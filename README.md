@@ -64,4 +64,3 @@ node build.mjs --personal  # 另生成个人版（注入本机已有 Key，权�
 已实现 F01–F07、F08a（源端免包化）、F09–F18 中的本阶段项；逐项状态见
 `docs/SubtitleUltimate-1.0-构建与测试报告.md`。
 未做：F08b 后端解包、F19 翻译、F21 Whisper（可选后端扩展，本阶段不做）、F20 时间轴校准（不可行，不做）。
-README.md
