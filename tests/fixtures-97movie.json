@@ -1,0 +1,724 @@
+[
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.assrt.net/v1/sub/search?q=97%E5%AE%B6%E6%9C%89%E5%9B%8D%E4%BA%8B%201997&cnt=15&filelist=1"
+  },
+  "response": {
+   "data": {
+    "sub": {
+     "result": "succeed",
+     "subs": {},
+     "action": "search",
+     "keyword": "97家有囍事 1997"
+    },
+    "status": 0
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/subtitles?languages=zh-cn%2Czh-tw%2Cze%2Czh%2Cen&type=movie&imdb_id=0118591"
+  },
+  "response": {
+   "data": {
+    "total_pages": 1,
+    "total_count": 5,
+    "per_page": 50,
+    "page": 1,
+    "data": [
+     {
+      "id": "9430689",
+      "type": "subtitle",
+      "attributes": {
+       "subtitle_id": "9430689",
+       "language": "zh-TW",
+       "download_count": 31,
+       "new_download_count": 72,
+       "hearing_impaired": false,
+       "hd": false,
+       "fps": 0,
+       "votes": 0,
+       "ratings": 0,
+       "from_trusted": false,
+       "foreign_parts_only": false,
+       "upload_date": "2024-07-06T07:10:52Z",
+       "ai_translated": false,
+       "nb_cd": 1,
+       "slug": "alls-well-ends-well-1997-webrip-iqiyi-zh-hans-simplified-chinese",
+       "thanks": 0,
+       "machine_translated": false,
+       "release": "Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans.Simplified Chinese",
+       "comments": "Rip from iQIYI. Runtime: 1h 32m (92 min). [Simplified Chinese]\nImported from subscene.com/subtitles/alls-well-ends-well-97-97-ga-yau-hei-si-1997/chinese-bg-code/2995658",
+       "legacy_subtitle_id": 11003540,
+       "legacy_uploader_id": 10030650,
+       "uploader": {
+        "uploader_id": null,
+        "name": "Anonymous",
+        "rank": "anonymous"
+       },
+       "feature_details": {
+        "feature_id": 650849,
+        "feature_type": "Movie",
+        "year": 1997,
+        "title": "All’s Well, Ends Well '97",
+        "movie_name": "1997 - All’s Well, Ends Well '97",
+        "imdb_id": 118591,
+        "tmdb_id": 64083
+       },
+       "url": "https://www.opensubtitles.com/zh-TW/subtitles/alls-well-ends-well-1997-webrip-iqiyi-zh-hans-simplified-chinese",
+       "related_links": [
+        {
+         "label": "All subtitles for all’s well, ends well '97",
+         "url": "https://www.opensubtitles.com/zh-TW/movies/alls-well-ends-well-1997-webrip-iqiyi-zh-hans-simplified-chinese",
+         "img_url": "https://s6.opensubtitles.com/features/9/4/8/650849.jpg"
+        }
+       ],
+       "files": [
+        {
+         "file_id": 10345116,
+         "cd_number": 1,
+         "file_name": "Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans"
+        }
+       ]
+      }
+     },
+     {
+      "id": "9430687",
+      "type": "subtitle",
+      "attributes": {
+       "subtitle_id": "9430687",
+       "language": "en",
+       "download_count": 49,
+       "new_download_count": 70,
+       "hearing_impaired": false,
+       "hd": false,
+       "fps": 0,
+       "votes": 0,
+       "ratings": 0,
+       "from_trusted": false,
+       "foreign_parts_only": false,
+       "upload_date": "2024-06-21T23:26:22Z",
+       "ai_translated": false,
+       "nb_cd": 2,
+       "slug": "alls-well-ends-well-97-1997-dvdrip-divx-odb-eng-cd1",
+       "thanks": 0,
+       "machine_translated": false,
+       "release": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG-CD1",
+       "comments": "Converted the DVD subtitle for VCD version\nImported from subscene.com/subtitles/alls-well-ends-well-97-97-ga-yau-hei-si-1997/english/443008",
+       "legacy_subtitle_id": 10352104,
+       "legacy_uploader_id": 10030650,
+       "uploader": {
+        "uploader_id": null,
+        "name": "Anonymous",
+        "rank": "anonymous"
+       },
+       "feature_details": {
+        "feature_id": 650849,
+        "feature_type": "Movie",
+        "year": 1997,
+        "title": "All’s Well, Ends Well '97",
+        "movie_name": "1997 - All’s Well, Ends Well '97",
+        "imdb_id": 118591,
+        "tmdb_id": 64083
+       },
+       "url": "https://www.opensubtitles.com/en/subtitles/alls-well-ends-well-97-1997-dvdrip-divx-odb-eng-cd1",
+       "related_links": [
+        {
+         "label": "All subtitles for all’s well, ends well '97",
+         "url": "https://www.opensubtitles.com/en/movies/alls-well-ends-well-97-1997-dvdrip-divx-odb-eng-cd1",
+         "img_url": "https://s2.opensubtitles.com/features/9/4/8/650849.jpg"
+        }
+       ],
+       "files": [
+        {
+         "file_id": 10345113,
+         "cd_number": 1,
+         "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1"
+        },
+        {
+         "file_id": 10345114,
+         "cd_number": 2,
+         "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2"
+        }
+       ]
+      }
+     },
+     {
+      "id": "5259741",
+      "type": "subtitle",
+      "attributes": {
+       "subtitle_id": "5259741",
+       "language": "en",
+       "download_count": 682,
+       "new_download_count": 302,
+       "hearing_impaired": false,
+       "hd": true,
+       "fps": 24,
+       "votes": 0,
+       "ratings": 0,
+       "from_trusted": false,
+       "foreign_parts_only": false,
+       "upload_date": "2020-08-11T03:44:27Z",
+       "ai_translated": false,
+       "nb_cd": 1,
+       "slug": "alls-well-ends-well-1997-1997-720p-bluray-x264-aac-yts-mx",
+       "thanks": 1,
+       "machine_translated": false,
+       "release": "Alls.Well.Ends.Well.1997.1997.720p.BluRay.x264.AAC-[YTS.MX]",
+       "comments": "",
+       "legacy_subtitle_id": 8313384,
+       "legacy_uploader_id": 1584883,
+       "uploader": {
+        "uploader_id": null,
+        "name": "Anonymous",
+        "rank": "anonymous"
+       },
+       "feature_details": {
+        "feature_id": 650849,
+        "feature_type": "Movie",
+        "year": 1997,
+        "title": "All’s Well, Ends Well '97",
+        "movie_name": "1997 - All’s Well, Ends Well '97",
+        "imdb_id": 118591,
+        "tmdb_id": 64083
+       },
+       "url": "https://www.opensubtitles.com/en/subtitles/alls-well-ends-well-1997-1997-720p-bluray-x264-aac-yts-mx",
+       "related_links": [
+        {
+         "label": "All subtitles for all’s well, ends well '97",
+         "url": "https://www.opensubtitles.com/en/movies/alls-well-ends-well-1997-1997-720p-bluray-x264-aac-yts-mx",
+         "img_url": "https://s8.opensubtitles.com/features/9/4/8/650849.jpg"
+        }
+       ],
+       "files": [
+        {
+         "file_id": 5362667,
+         "cd_number": 1,
+         "file_name": "Alls.Well.Ends.Well.1997.1997.720p.BluRay.x264.AAC-[YTS.MX].eng"
+        }
+       ]
+      }
+     },
+     {
+      "id": "4467836",
+      "type": "subtitle",
+      "attributes": {
+       "subtitle_id": "4467836",
+       "language": "zh-CN",
+       "download_count": 7294,
+       "new_download_count": 825,
+       "hearing_impaired": false,
+       "hd": true,
+       "fps": 0,
+       "votes": 0,
+       "ratings": 0,
+       "from_trusted": false,
+       "foreign_parts_only": false,
+       "upload_date": "2014-12-16T13:35:31Z",
+       "ai_translated": false,
+       "nb_cd": 1,
+       "slug": "alls-wellends-well-97-1997-1080p-web-dl-aac-h-264-chd-chs",
+       "thanks": 0,
+       "machine_translated": false,
+       "release": "Alls.WellEnds.Well.97.1997.1080p.WEB-DL.AAC.H.264.CHD.Chs",
+       "comments": "来源: 转载/未知/其他",
+       "legacy_subtitle_id": 5935864,
+       "legacy_uploader_id": 1955708,
+       "uploader": {
+        "uploader_id": 67003,
+        "name": "ZimukuChina",
+        "rank": "Trusted member"
+       },
+       "feature_details": {
+        "feature_id": 650849,
+        "feature_type": "Movie",
+        "year": 1997,
+        "title": "All’s Well, Ends Well '97",
+        "movie_name": "1997 - All’s Well, Ends Well '97",
+        "imdb_id": 118591,
+        "tmdb_id": 64083
+       },
+       "url": "https://www.opensubtitles.com/zh-CN/subtitles/alls-wellends-well-97-1997-1080p-web-dl-aac-h-264-chd-chs",
+       "related_links": [
+        {
+         "label": "All subtitles for all’s well, ends well '97",
+         "url": "https://www.opensubtitles.com/zh-CN/movies/alls-wellends-well-97-1997-1080p-web-dl-aac-h-264-chd-chs",
+         "img_url": "https://s3.opensubtitles.com/features/9/4/8/650849.jpg"
+        }
+       ],
+       "files": [
+        {
+         "file_id": 4578470,
+         "cd_number": 1,
+         "file_name": "Alls.WellEnds.Well.97.1997.1080p.WEB-DL.AAC.H.264.CHD.Chs"
+        }
+       ]
+      }
+     },
+     {
+      "id": "4467823",
+      "type": "subtitle",
+      "attributes": {
+       "subtitle_id": "4467823",
+       "language": "en",
+       "download_count": 2641,
+       "new_download_count": 221,
+       "hearing_impaired": false,
+       "hd": false,
+       "fps": 25,
+       "votes": 0,
+       "ratings": 0,
+       "from_trusted": false,
+       "foreign_parts_only": false,
+       "upload_date": "2005-03-01T00:00:00Z",
+       "ai_translated": false,
+       "nb_cd": 1,
+       "slug": "all-s-well-ends-well-97-1997-dvdrip-divx-subs",
+       "thanks": 2,
+       "machine_translated": false,
+       "release": "All's Well Ends Well 97 1997 DVDRip DivX Subs",
+       "comments": null,
+       "legacy_subtitle_id": 215006,
+       "legacy_uploader_id": 37141,
+       "uploader": {
+        "uploader_id": 3408,
+        "name": "mlapacek (a)",
+        "rank": "Platinum Member"
+       },
+       "feature_details": {
+        "feature_id": 650849,
+        "feature_type": "Movie",
+        "year": 1997,
+        "title": "All’s Well, Ends Well '97",
+        "movie_name": "1997 - All’s Well, Ends Well '97",
+        "imdb_id": 118591,
+        "tmdb_id": 64083
+       },
+       "url": "https://www.opensubtitles.com/en/subtitles/all-s-well-ends-well-97-1997-dvdrip-divx-subs",
+       "related_links": [
+        {
+         "label": "All subtitles for all’s well, ends well '97",
+         "url": "https://www.opensubtitles.com/en/movies/all-s-well-ends-well-97-1997-dvdrip-divx-subs",
+         "img_url": "https://s2.opensubtitles.com/features/9/4/8/650849.jpg"
+        }
+       ],
+       "files": [
+        {
+         "file_id": 4578455,
+         "cd_number": 1,
+         "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":10345116,\"file_format\":\"srt\"}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/72CD41174DE481B261BFE196C37A6032A6EEF8E394CDFE68019714B2C346494113F2F5A84B404F9021457BE644A086AE82F409BFBBA18274A28259AFBE1C6D956BCD105311E24CBBB6EF4BC4FF0FDDCEF363782C20222940DB634C9C1A09DD292FB2EFA596F4785E217CF220F139A5B81B8031A98E2E294605E29D4A9B9DAF4332A3A40F9F409D508E5FC1C89378DFFC3CC0F990DE38C684437DFC17E6602A2559DAAE8ED5404DA955EACDB612D21DF8E59AF6ED9022C8AFFD53DA3314CBAF43233287B51568C7CA8035A3FC581B2FFC031D0D12F11945A1153ED7D83E94B70D1C49E7AEACA2659E7B23781C908708B2B3DC08776CF43B423A19B559848CEEF0ACA383F4AC30E41C305A9A67ACFC537655DE155C70DD73403BD41344A00D568584AAF3C7BA30468D7023FE1FE6E4C1761ACAEDBBA433C52B654F874A5E66C7520E52D8D968DA97B84BF51A63F79D18A0F8EA39FA3EEFF1E2BC8500/subfile/Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans.srt",
+    "file_name": "Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344534 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:eff::402:3b",
+    "uid": 2,
+    "ts": 1797344534
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":10345116}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/72CD41174DE481B261BFE196C37A6032A6EEF8E394CDFE68019714B2C346494113F2F5A84B404F9021457BE644A086AE82F409BFBBA18274A28259AFBE1C6D956BCD105311E24CBBB6EF4BC4FF0FDDCEF363782C20222940DB634C9C1A09DD292FB2EFA596F4785E217CF220F139A5B81B8031A98E2E294605E29D4A9B9DAF4332A3A40F9F409D508E5FC1C89378DFFC3CC0F990DE38C684437DFC17E6602A2559DAAE8ED5404DA955EACDB612D21DF8E59AF6ED9022C8AFFD53DA3314CBAF43233287B51568C7CA8035A3FC581B2FFC031D0D12F11945A1153ED7D83E94B70D1C49E7AEACA2659E7B23781C908708B2B3DC08776CF43B423A19B559848CEEF0ACA383F4AC30E41C305A9A67ACFC537655DE155C70DD73403BD41344A00D568584AAF3C7BA30468D7023FE1FE6E4C1761ACAEDBBA433C52B654F874A5E66C7520E52D8D968DA97B84BF51A63F79D18A0F8EA39FA3EEFF1E2BC8500/subfile/Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans.srt",
+    "file_name": "Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344541 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:9ba::62:bd",
+    "uid": 2,
+    "ts": 1797344541
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":10345113,\"file_format\":\"srt\"}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/B9D10E94077636A4C1F00F9617BD8C48DB5C78A59B0678B1B9272A5A7D32826B21BA03D7DE3DB7FA8E05658A06C4FA0D2DA8F71FAF069C25ACF470CA2D59A2C06242E35620BA2A6CD3B9468E56C8D53435AD300E8C2B2E85D79EBB7F2FB4144A556E315B90CABFB33D917C07557495F7817FE3A3E8DD3DDB2376BC24FE1F9FFE1F2BAED22418B3DD0F56CA5F419A24695F3009B6E83FD71913AB4CABFD9D3567D1DDF7EE683273479D797A597DF3F5B3D712FFD4B7FCEF411C4D154B1AFA24D30F74D01AD418B6229248F173CC7D2C1E050780826C2EF1AC64E062B73E8519ED71E21F8D4FD581685F71DFA06BE36951ED738D365FF4C7C932424280D3096A4492FA39930FCE414A3C01090968F5A7D760C86363DA01423769B103A79260BA8C9B354D07A6453EE88F3D42D003AAE9292064AE265FB51012769378A300E2212A7F812CBE7452F2E1E4BF339DD9AB6524D9478A860E1591B2C8E3B6C14EE2CA419B/subfile/Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1.srt",
+    "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344544 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:230::171:1f7",
+    "uid": 2,
+    "ts": 1797344544
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":10345113}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/B9D10E94077636A4C1F00F9617BD8C48DB5C78A59B0678B1B9272A5A7D32826B21BA03D7DE3DB7FA8E05658A06C4FA0D2DA8F71FAF069C25ACF470CA2D59A2C06242E35620BA2A6CD3B9468E56C8D53435AD300E8C2B2E85D79EBB7F2FB4144A556E315B90CABFB33D917C07557495F7817FE3A3E8DD3DDB2376BC24FE1F9FFE1F2BAED22418B3DD0F56CA5F419A24695F3009B6E83FD71913AB4CABFD9D3567D1DDF7EE683273479D797A597DF3F5B3D712FFD4B7FCEF411C4D154B1AFA24D30F74D01AD418B6229248F173CC7D2C1E050780826C2EF1AC64E062B73E8519ED71E21F8D4FD581685F71DFA06BE36951ED738D365FF4C7C932424280D3096A4492FA39930FCE414A3C01090968F5A7D760C86363DA01423769B103A79260BA8C9B354D07A6453EE88F3D42D003AAE9292064AE265FB51012769378A300E2212A7F812CBE7452F2E1E4BF339DD9AB6524D9478A860E1591B2C8E3B6C14EE2CA419B/subfile/Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1.srt",
+    "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344545 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:15c::58e:21",
+    "uid": 2,
+    "ts": 1797344545
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":10345114,\"file_format\":\"srt\"}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/95B76EF18E2FEC4BAAC690CB4AB4B1DC50865330371DF8446207C8BB6390E0EAD05A630E71DFAD08923C56EE85BECC0895F8BACBDC80C2DB13F8D05109BA81369DFA52B7A182C3D80E049D975443B5FB2E944F6C96A0F0282F6EF13D4DCA9BAEA3E15649E561EDD65318F3362AABE36BC603B3E8296B4EB73F3A3180439995B1CCA324705DB712032F3C2B88D305B64FCAA54D7D98D965157B8CD1EE5471F1D92A3A0F03564199DC751C0CFC1B553782F0F2CD6F63AEC464B38A68CBA0B5A6767E2AE9462FE58FEA312E9B90E4727B68226E07228CE859D6D72BC516A908B13A7BC3A7C4AE52BED2D2ABE9EBEC4AF9932B1C01DACE15D0F22E7EDF9D914E267171865E05C2E3268DDE11652AF68FE20473DA86EB813B6A155EA19C93CB5D7261C924476B5996DC51804752877324339291EA07F10EB3F481838CA5504EEBE2DDA0847A0933AD3280278A60DBA2795F513D89152D9C741C422B8B8A7FEC04B67E41/subfile/Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2.srt",
+    "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344546 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:516::26b:d9",
+    "uid": 2,
+    "ts": 1797344546
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":10345114}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/95B76EF18E2FEC4BAAC690CB4AB4B1DC50865330371DF8446207C8BB6390E0EAD05A630E71DFAD08923C56EE85BECC0895F8BACBDC80C2DB13F8D05109BA81369DFA52B7A182C3D80E049D975443B5FB2E944F6C96A0F0282F6EF13D4DCA9BAEA3E15649E561EDD65318F3362AABE36BC603B3E8296B4EB73F3A3180439995B1CCA324705DB712032F3C2B88D305B64FCAA54D7D98D965157B8CD1EE5471F1D92A3A0F03564199DC751C0CFC1B553782F0F2CD6F63AEC464B38A68CBA0B5A6767E2AE9462FE58FEA312E9B90E4727B68226E07228CE859D6D72BC516A908B13A7BC3A7C4AE52BED2D2ABE9EBEC4AF9932B1C01DACE15D0F22E7EDF9D914E267171865E05C2E3268DDE11652AF68FE20473DA86EB813B6A155EA19C93CB5D7261C924476B5996DC51804752877324339291EA07F10EB3F481838CA5504EEBE2DDA0847A0933AD3280278A60DBA2795F513D89152D9C741C422B8B8A7FEC04B67E41/subfile/Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2.srt",
+    "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344548 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:eff::160:118",
+    "uid": 2,
+    "ts": 1797344548
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":5362667,\"file_format\":\"srt\"}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/7B95415C5066F163C24ACC7A411D8AE11BCDF6D1E539693E844070A8AADC48DBAEED45AD17CD7CE331948DD3E537102D3DFAC7C2C0A93CA9E221230442A5A061045919D23AAAB8DB8919A928D4E7231502081CE2C47C9DFB0071EF856D62E1250268CFC1DAF9141163E5632DD8A6AD36A76B835ABDD7336526C3BD9ACAD3BB3CE9E010972E82CFC52B3949CC7984E0E1F63EA1588C796727FF823C2AC5B257C53F295E070C8FD1A7D0589D5D479DA6891D127D04D46CB2459C1CB46D53172D53F9D60C3877E49565124F9B084C90E479371EEA77E47702BA97B9C45E73B9F3B16E324B9720752AEF62DDAE664CDB5F57828147FF0AEAD0AAC6A31EC252368343ECA95F3B0628CC853A626BB9F5601B39E163D7D0BC0C1AD8BCB732BF905DCA9B7F27366C5B27A6E558E0C6F8F3FB9FE5DC4B0CC8278DE67A3B19A5E489E18B58F1E23065E5E11FF5D6A0EB13C5577D480B6761A85317C7B7083DDD643FEC34A5B5354269C64F6BF25B584BC9/subfile/Alls.Well.Ends.Well.1997.1997.720p.BluRay.x264.AAC-%5BYTS.MX%5D.eng.srt",
+    "file_name": "Alls.Well.Ends.Well.1997.1997.720p.BluRay.x264.AAC-[YTS.MX].eng.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344549 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:cd8::3cd:2a",
+    "uid": 2,
+    "ts": 1797344549
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":5362667}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/7B95415C5066F163C24ACC7A411D8AE11BCDF6D1E539693E844070A8AADC48DBAEED45AD17CD7CE331948DD3E537102D3DFAC7C2C0A93CA9E221230442A5A061045919D23AAAB8DB8919A928D4E7231502081CE2C47C9DFB0071EF856D62E1250268CFC1DAF9141163E5632DD8A6AD36A76B835ABDD7336526C3BD9ACAD3BB3CE9E010972E82CFC52B3949CC7984E0E1F63EA1588C796727FF823C2AC5B257C53F295E070C8FD1A7D0589D5D479DA6891D127D04D46CB2459C1CB46D53172D53F9D60C3877E49565124F9B084C90E479371EEA77E47702BA97B9C45E73B9F3B16E324B9720752AEF62DDAE664CDB5F57828147FF0AEAD0AAC6A31EC252368343ECA95F3B0628CC853A626BB9F5601B39E163D7D0BC0C1AD8BCB732BF905DCA9B7F27366C5B27A6E558E0C6F8F3FB9FE5DC4B0CC8278DE67A3B19A5E489E18B58F1E23065E5E11FF5D6A0EB13C5577D480B6761A85317C7B7083DDD643FEC34A5B5354269C64F6BF25B584BC9/subfile/Alls.Well.Ends.Well.1997.1997.720p.BluRay.x264.AAC-%5BYTS.MX%5D.eng.srt",
+    "file_name": "Alls.Well.Ends.Well.1997.1997.720p.BluRay.x264.AAC-[YTS.MX].eng.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344551 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:15c::182:f7",
+    "uid": 2,
+    "ts": 1797344551
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":4578470,\"file_format\":\"srt\"}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/05BC870851432C8D84489C08F21A3EC3D2BDD7818EBF4DAE353380D9CE6904BC34530CFDA776803D252F33787E44126500A2408B8D92FBBB2D0C167C35268322844DCA14FFE314E6EFAEDB9AE2641E912FFA3A485A118DB4C146717EC67F84A5E49F2C9B662778971B461A65AC1CAD3F793928F1C83581811E977F4CF99FB5417FBC750A18047884430A2448B6F455D8526ED11E3F6BE4594F1FB72826A2EAA16CA9F5560EC703DFC74C636C208C7C871EDD82F873110AC0EFDBFDD63A3C6A5B2FAB6C44F73C62A2DF254E618A3A7B9BE0BDD24C90A08200592D43C75A58AF6A8598146473CF4DF93532E4A2F6A7CBC75256547DEDE8D74F8FC79EB23660017D40BAFEF53F9C4679FCA224C33FB17CAB1EF4B0E17929BFDC0321A8F92BBA525E2F522AA4316CA1273F83A69E7F08C97D23801D24D6CA073A8F63E0F735ACFA32DBFD4242FEC80164D104C7486D3E58E5948777D730EF9D12002296667629C2238A30C22E6C05/subfile/Alls.WellEnds.Well.97.1997.1080p.WEB-DL.AAC.H.264.CHD.Chs.srt",
+    "file_name": "Alls.WellEnds.Well.97.1997.1080p.WEB-DL.AAC.H.264.CHD.Chs.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344553 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:516::48c:4d",
+    "uid": 2,
+    "ts": 1797344553
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":4578470}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/05BC870851432C8D84489C08F21A3EC3D2BDD7818EBF4DAE353380D9CE6904BC34530CFDA776803D252F33787E44126500A2408B8D92FBBB2D0C167C35268322844DCA14FFE314E6EFAEDB9AE2641E912FFA3A485A118DB4C146717EC67F84A5E49F2C9B662778971B461A65AC1CAD3F793928F1C83581811E977F4CF99FB5417FBC750A18047884430A2448B6F455D8526ED11E3F6BE4594F1FB72826A2EAA16CA9F5560EC703DFC74C636C208C7C871EDD82F873110AC0EFDBFDD63A3C6A5B2FAB6C44F73C62A2DF254E618A3A7B9BE0BDD24C90A08200592D43C75A58AF6A8598146473CF4DF93532E4A2F6A7CBC75256547DEDE8D74F8FC79EB23660017D40BAFEF53F9C4679FCA224C33FB17CAB1EF4B0E17929BFDC0321A8F92BBA525E2F522AA4316CA1273F83A69E7F08C97D23801D24D6CA073A8F63E0F735ACFA32DBFD4242FEC80164D104C7486D3E58E5948777D730EF9D12002296667629C2238A30C22E6C05/subfile/Alls.WellEnds.Well.97.1997.1080p.WEB-DL.AAC.H.264.CHD.Chs.srt",
+    "file_name": "Alls.WellEnds.Well.97.1997.1080p.WEB-DL.AAC.H.264.CHD.Chs.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344554 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:15c::b:253",
+    "uid": 2,
+    "ts": 1797344554
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":4578455,\"file_format\":\"srt\"}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/C8B99A53E99746B4F42BDA0E83FCAE0CDB8F060B6F0034B7F89F40D04A2F007900A2EA90F00D3B5D38D89F427789AA96951AEB915DD89A5DEB47F98494319B603C41AC21984A07A6BF35A2A47D559F4F86054F95CFADABE817A3A6ADBDA90D49B91309A3E289F0E415312D188A9F6CFE59D8B3EFF0C5E1AB1ADE465D2A6F342801619FE214B58D00CC1D89CBC521D5C7366FD7101882421C097A60D38873B78B7CD7D941D2F562D25F1A8808364B4B99ECE8B0C444DF72C78CFC2CB3AE18D99159E9900CFE26E44665A1DCF885501D7AB741A0A35BE25AB1A405EC6648E2B530A898D9075C1CCB87C224374BB9F37D22B2B774B7022C460434DDFDFD7EE29BED66C4E0DF965F194C109F19768F0B61640D667818DDE8C55B1B1A8628BBAAE84AEA583868BEDBE5B2C63FCAC0C6531D9DABA54E76393D4D8A46D9A0C708D344BF0DF23E86E4B39690A23A096FC6A180B94578BBEB557140EA4C6101EE/subfile/Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG.srt",
+    "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344556 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:516::26a:c9",
+    "uid": 2,
+    "ts": 1797344556
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.opensubtitles.com/api/v1/download",
+   "data": "{\"file_id\":4578455}"
+  },
+  "response": {
+   "data": {
+    "link": "https://www.opensubtitles.com/download/C8B99A53E99746B4F42BDA0E83FCAE0CDB8F060B6F0034B7F89F40D04A2F007900A2EA90F00D3B5D38D89F427789AA96951AEB915DD89A5DEB47F98494319B603C41AC21984A07A6BF35A2A47D559F4F86054F95CFADABE817A3A6ADBDA90D49B91309A3E289F0E415312D188A9F6CFE59D8B3EFF0C5E1AB1ADE465D2A6F342801619FE214B58D00CC1D89CBC521D5C7366FD7101882421C097A60D38873B78B7CD7D941D2F562D25F1A8808364B4B99ECE8B0C444DF72C78CFC2CB3AE18D99159E9900CFE26E44665A1DCF885501D7AB741A0A35BE25AB1A405EC6648E2B530A898D9075C1CCB87C224374BB9F37D22B2B774B7022C460434DDFDFD7EE29BED66C4E0DF965F194C109F19768F0B61640D667818DDE8C55B1B1A8628BBAAE84AEA583868BEDBE5B2C63FCAC0C6531D9DABA54E76393D4D8A46D9A0C708D344BF0DF23E86E4B39690A23A096FC6A180B94578BBEB557140EA4C6101EE/subfile/Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG.srt",
+    "file_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG.srt",
+    "requests": 1,
+    "remaining": 4,
+    "message": "Your quota will be renewed in 9 hours and 37 minutes (2026-12-15 23:59:59 UTC) ts=1797344558 ",
+    "reset_time": "9 hours and 37 minutes",
+    "reset_time_utc": "2026-12-15T23:59:59.999Z",
+    "uk": "app_208692_2606:54c1:1:230::11:1fc",
+    "uid": 2,
+    "ts": 1797344558
+   },
+   "statusCode": 200
+  }
+ },
+ {
+  "method": "request",
+  "match": {
+   "url": "https://api.subdl.com/api/v1/subtitles?api_key=FX_SUBDL_KEY&type=movie&languages=ZH%2CEN&subs_per_page=30&unpack=1&imdb_id=tt0118591"
+  },
+  "response": {
+   "data": {
+    "status": true,
+    "results": [
+     {
+      "sd_id": 26780,
+      "name": "All's Well, Ends Well (97家有囍事 / 97 ga yau hei si)",
+      "type": "movie",
+      "imdb_id": "tt0118591",
+      "tmdb_id": 64083,
+      "first_air_date": null,
+      "release_date": "1997-02-06T00:00:00.000Z",
+      "slug": "alls-well-ends-well-97-97-ga-yau-hei-si-1997",
+      "year": 1997
+     }
+    ],
+    "subtitles": [
+     {
+      "release_name": "Alls.Well.Ends.Well.1997.WEBRip.iQIYI.zh-Hans.SimplifiedChinese",
+      "name": "SUBDL::alls-well-ends-well-97-97-ga-yau-hei-si-1997-chinese-bg-code-2995658.zip",
+      "lang": "chinese-bg-code",
+      "author": "NguyenBich",
+      "url": "/subtitle/2998474-2995658.zip?api_key=FX_SUBDL_KEY",
+      "subtitlePage": "/s/info/0ebM9D8ULh",
+      "season": 0,
+      "episode": null,
+      "language": "ZH",
+      "framerate": 0,
+      "fps": null,
+      "hi": false,
+      "episode_from": null,
+      "episode_end": 0,
+      "full_season": false,
+      "unpack_files": [
+       {
+        "file_n_id": "bNrV2l6XHK",
+        "name": "Alls.Well.Ends.Well.1997..WEBRip.iQIYI.zh-Hans.srt",
+        "release_name": "Alls.Well.Ends.Well.1997..WEBRip.iQIYI.zh-Hans",
+        "season": 0,
+        "episode": 0,
+        "language": "ZH",
+        "hi": false,
+        "format": "srt",
+        "size": 110823,
+        "md5": "cb7e72f5e58c278f97e5b3b8b8190b94",
+        "url": "/subtitle/0ebM9D8ULh/bNrV2l6XHK?api_key=FX_SUBDL_KEY"
+       }
+      ]
+     },
+     {
+      "release_name": "Alls.Well.Ends.Well.1997.CHINESE.BluRay.H264.AAC-VXT / FGT",
+      "name": "alls-well-ends-well-97-97-ga-yau-hei-si-1997_english-2210980.zip",
+      "lang": "english",
+      "author": "tedi",
+      "url": "/subtitle/1910807-2210980.zip?api_key=FX_SUBDL_KEY",
+      "subtitlePage": "/s/info/AN5vOnNbgy",
+      "season": 0,
+      "episode": null,
+      "language": "EN",
+      "framerate": 0,
+      "fps": null,
+      "hi": false,
+      "episode_from": null,
+      "episode_end": 0,
+      "full_season": false,
+      "unpack_files": [
+       {
+        "file_n_id": "I1A7aIVzJ4",
+        "name": "Alls.Well.Ends.Well.1997.CHINESE.BluRay.H264.AAC-VXT.srt",
+        "release_name": "Alls.Well.Ends.Well.1997.CHINESE.BluRay.H264.AAC-VXT",
+        "season": 0,
+        "episode": 0,
+        "language": "EN",
+        "hi": false,
+        "format": "srt",
+        "size": 117258,
+        "md5": "41a521e49dbf1d4f59197c0b1d39ded0",
+        "url": "/subtitle/AN5vOnNbgy/I1A7aIVzJ4?api_key=FX_SUBDL_KEY"
+       }
+      ]
+     },
+     {
+      "release_name": "Alls.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG-CD1",
+      "name": "SUBDL.com::alls.well.ends.well.97.97.ga.yau.hei.si.1997443008.zip",
+      "lang": "english",
+      "author": "lamellama",
+      "url": "/subtitle/634396-443008.zip?api_key=FX_SUBDL_KEY",
+      "subtitlePage": "/s/info/kjdrwRp9fr",
+      "season": 0,
+      "episode": null,
+      "language": "EN",
+      "framerate": 0,
+      "fps": null,
+      "hi": false,
+      "episode_from": null,
+      "episode_end": 0,
+      "full_season": false,
+      "unpack_files": [
+       {
+        "file_n_id": "sopn6cRGVn",
+        "name": "All's.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1.srt",
+        "release_name": "All's.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_CD1",
+        "season": 0,
+        "episode": 0,
+        "language": "EN",
+        "hi": false,
+        "format": "srt",
+        "size": 72358,
+        "md5": "659fea9eca304588ff31c5b5295c901d",
+        "url": "/subtitle/kjdrwRp9fr/sopn6cRGVn?api_key=FX_SUBDL_KEY"
+       },
+       {
+        "file_n_id": "rFLH4hzor2",
+        "name": "All's.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2.srt",
+        "release_name": "All's.Well.Ends.Well.97.1997.DVDRip.DivX-ODB.ENG_cd2",
+        "season": 0,
+        "episode": 0,
+        "language": "EN",
+        "hi": false,
+        "format": "srt",
+        "size": 40501,
+        "md5": "019dedfd8c2afc278cdb99503025ef80",
+        "url": "/subtitle/kjdrwRp9fr/rFLH4hzor2?api_key=FX_SUBDL_KEY"
+       }
+      ]
+     }
+    ],
+    "totalPages": 1,
+    "currentPage": 1
+   },
+   "statusCode": 200
+  }
+ }
+]
